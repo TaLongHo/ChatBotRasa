@@ -1,0 +1,57 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - no_more_question
+  - thank_you
+  - bot_challenge
+  - ask_appointment
+  - ask_pending_orders
+  - ask_order_status
+
+actions:
+  - action_check_pending_orders
+  - action_check_order_status
+
+responses:
+
+  utter_greet:
+    - text: "Xin chào Quý khách. Tôi là trợ lý hỗ trợ của Pet Center. Tôi có thể hỗ trợ Quý khách về sản phẩm, đơn hàng, lịch hẹn, dịch vụ và các thông tin liên quan đến hệ thống."
+    - text: "Chào Quý khách. Pet Center rất vui được hỗ trợ. Quý khách có thể đặt câu hỏi liên quan đến sản phẩm, dịch vụ, lịch hẹn hoặc đơn hàng để tôi hỗ trợ tốt hơn."
+    - text: "Xin chào. Tôi là chatbot hỗ trợ khách hàng của Pet Center. Tôi có thể hỗ trợ Quý khách kiểm tra thông tin đơn hàng, lịch hẹn, sản phẩm và các dịch vụ hiện có."
+
+  utter_goodbye:
+    - text: "Cảm ơn Quý khách đã liên hệ với Pet Center. Nếu cần hỗ trợ thêm, Quý khách có thể quay lại bất cứ lúc nào."
+    - text: "Pet Center cảm ơn Quý khách đã sử dụng hệ thống. Chúc Quý khách một ngày tốt lành."
+    - text: "Xin cảm ơn Quý khách đã sử dụng dịch vụ của Pet Center. Hẹn gặp lại Quý khách trong những lần hỗ trợ tiếp theo."
+
+  utter_bot_challenge:
+    - text: "Tôi là chatbot hỗ trợ khách hàng của Pet Center. Tôi được phát triển để hỗ trợ tư vấn, giải đáp thông tin và hỗ trợ các chức năng liên quan đến hệ thống."
+    - text: "Tôi là trợ lý AI của Pet Center. Tôi có thể hỗ trợ Quý khách về đơn hàng, sản phẩm, lịch hẹn, thanh toán và các dịch vụ hiện có trên hệ thống."
+
+  utter_ask_appointment:
+    - text: "Tôi sẽ hỗ trợ Quý khách kiểm tra lịch hẹn. Quý khách vui lòng cung cấp thông tin liên quan để tôi hỗ trợ chính xác hơn."
+    - text: "Để kiểm tra lịch hẹn hoặc lịch khám, Quý khách vui lòng cung cấp tên pet hoặc thông tin đặt lịch."
+
+  utter_no_more_question:
+    - text: "Vâng. Nếu cần hỗ trợ thêm về sản phẩm, dịch vụ hoặc các thông tin khác trên hệ thống, Quý khách có thể liên hệ lại bất cứ lúc nào."
+    - text: "Cảm ơn Quý khách đã trao đổi cùng Pet Center. Tôi luôn sẵn sàng hỗ trợ khi Quý khách cần thêm thông tin."
+    - text: "Tôi rất vui khi được hỗ trợ Quý khách. Nếu cần thêm thông tin trong thời gian tới, Quý khách có thể quay lại bất cứ lúc nào."
+
+  utter_thank_you:
+    - text: "Rất vui khi có thể hỗ trợ Quý khách."
+    - text: "Không có gì ạ. Nếu cần thêm thông tin, Quý khách có thể tiếp tục đặt câu hỏi."
+    - text: "Pet Center rất hân hạnh được hỗ trợ Quý khách."
+
+  utter_out_of_scope:
+    - text: "Xin lỗi Quý khách. Hiện tại tôi chỉ hỗ trợ các nội dung liên quan đến hệ thống, sản phẩm và dịch vụ của Pet Center."
+    - text: "Tôi rất tiếc, hiện tại tôi chưa thể hỗ trợ nội dung này. Quý khách có thể đặt câu hỏi liên quan đến sản phẩm, đơn hàng, lịch hẹn hoặc dịch vụ của Pet Center."
+
+  utter_ask_pending_orders:
+    - text: "Tôi sẽ hỗ trợ kiểm tra các đơn hàng chưa hoàn thành của Quý khách. Vui lòng chờ trong giây lát."
+    - text: "Tôi đang kiểm tra các đơn hàng đang chờ xử lý, vận chuyển hoặc chưa hoàn tất của Quý khách."
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

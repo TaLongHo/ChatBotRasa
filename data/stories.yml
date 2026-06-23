@@ -1,0 +1,8 @@
+version: "3.1"
+
+stories:
+
+- story: ask appointment story
+  steps:
+    - intent: ask_appointment
+    - action: utter_ask_appointment

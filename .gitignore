@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+
+.venv/
+venv/
+
+models/
+.rasa/
+
+.idea/
+.vscode/
+
+.DS_Store

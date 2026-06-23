@@ -1,0 +1,43 @@
+version: "3.1"
+
+rules:
+
+- rule: respond to greet
+  steps:
+    - intent: greet
+    - action: utter_greet
+
+- rule: respond to goodbye
+  steps:
+    - intent: goodbye
+    - action: utter_goodbye
+
+- rule: respond to bot challenge
+  steps:
+    - intent: bot_challenge
+    - action: utter_bot_challenge
+
+- rule: respond to no more question
+  steps:
+    - intent: no_more_question
+    - action: utter_no_more_question
+
+- rule: respond to thank you
+  steps:
+    - intent: thank_you
+    - action: utter_thank_you
+
+- rule: respond to out of scope
+  steps:
+    - intent: out_of_scope
+    - action: utter_out_of_scope
+
+- rule: check pending orders
+  steps:
+    - intent: ask_pending_orders
+    - action: action_check_pending_orders
+
+- rule: respond to ask order status
+  steps:
+    - intent: ask_order_status
+    - action: action_check_order_status 

@@ -1,0 +1,163 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hello
+    - hi
+    - hey
+    - xin chào
+    - chào
+    - alo
+    - hello bot
+    - hi bot
+    - chào bạn tôi cần giúp đỡ
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - tạm biệt
+    - hẹn gặp lại
+    - bai
+    - bye bot
+    - chào tạm biệt
+    - gặp lại sau nha
+    - tôi đi đây
+    - tạm biệt bot
+
+- intent: no_more_question
+  examples: |
+    - thôi tôi không hỏi nữa
+    - hết biết hỏi gì rồi
+    - vậy thôi nha
+    - không cần nữa
+    - tôi xong rồi
+    - thôi để khi khác nha
+    - thôi nha
+    - chắc đủ rồi
+    - không biết hỏi gì nữa
+    - vậy được rồi
+    - thôi cảm ơn nha
+    - chắc vậy thôi
+    - tôi ổn rồi
+    - không cần hỏi thêm đâu
+    - thôi để bữa khác
+    - vậy là được rồi
+    - không còn gì để hỏi nữa
+    - tôi không biết hỏi gì
+    - tôi đang chưa biết hỏi gì
+    - tôi đang chưa có câu hỏi
+    - không biết hỏi gì thêm
+    - chắc hết rồi
+    - vậy đủ rồi nha
+    - không còn gì nữa
+    - thôi chắc đủ rồi
+
+- intent: thank_you
+  examples: |
+    - cảm ơn
+    - cảm ơn bạn
+    - thank you
+    - cảm ơn nhé
+    - cảm ơn nhiều
+    - thanks
+
+- intent: bot_challenge
+  examples: |
+    - bạn là ai
+    - ai tạo ra bạn
+    - bạn là bot hả
+    - bạn có phải AI không
+    - are you a bot
+    - who are you
+    - bạn tên gì
+
+- intent: ask_appointment
+  examples: |
+    - pet của tui có lịch khám không
+    - kiểm tra lịch hẹn cho pet
+    - lịch khám hôm nay
+    - cho tui xem lịch của pet
+    - pet Milo có lịch không
+    - kiểm tra lịch khám
+    - hôm nay có lịch hẹn không
+    - lịch hẹn của pet là gì
+    - pet của tôi hiện tại có lịch hẹn khám bệnh không bot
+
+- intent: ask_pending_orders
+  examples: |
+    - tôi còn đơn nào chưa giao không
+    - còn bao nhiêu đơn chưa giao
+    - đơn hàng nào chưa hoàn thành
+    - tôi còn đơn đang xử lý không
+    - hàng của tôi đã giao hết chưa
+    - cho tôi xem đơn chưa giao
+    - còn đơn nào chưa nhận được không
+    - đơn hàng nào đang chuẩn bị
+    - tôi còn bao nhiêu đơn chưa hoàn thành
+    - có đơn nào đang vận chuyển không
+    - kiểm tra đơn hàng chưa giao giúp tôi
+    - còn đơn nào đang chờ xác nhận không
+    - các đơn chưa hoàn tất của tôi
+    - cho tôi xem những đơn đang giao
+    - tôi có đơn nào đang shipping không
+    - hiện tại còn đơn nào chưa giao tới không
+    - còn hàng nào đang trên đường giao không
+    - tôi muốn kiểm tra các đơn chưa hoàn thành
+    - những đơn nào vẫn đang xử lý
+    - tôi còn đơn pending nào không
+    - tôi còn đơn processing nào không
+    - tôi còn đơn shipping nào không
+    - còn đơn nào chưa completed không
+    - liệt kê các đơn chưa hoàn thành
+    - cho tôi xem tất cả đơn chưa giao
+    - tôi còn bao nhiêu đơn đang vận chuyển
+    - hiện tại còn bao nhiêu đơn chưa hoàn tất
+    - tôi có đơn nào chưa nhận hàng không
+    - còn đơn nào đang chờ xử lý không
+    - các đơn hàng chưa hoàn thành của tôi
+
+- intent: ask_order_status
+  examples: |
+    - đơn hàng của tôi đang ở trạng thái nào
+    - đơn mới nhất của tôi đã giao chưa
+    - đơn hàng gần đây của tôi đang thế nào
+    - đơn hôm qua của tôi sao rồi
+    - đơn hàng của tôi được duyệt chưa
+    - đơn hàng của tôi được giao tới đâu rồi
+    - đơn hàng hiện tại của tôi đang như thế nào rồi
+    - đơn của tôi hiện tại đang như thế nào rồi
+    - đơn hàng của tôi tới đâu rồi
+    - kiểm tra trạng thái đơn hàng giúp tôi
+    - cho tôi biết tình trạng đơn hàng
+    - đơn hàng mới nhất của tôi đang sao rồi
+    - đơn của tôi giao đến đâu rồi
+    - tình trạng đơn hàng hiện tại
+    - đơn gần nhất của tôi đang ở bước nào
+    - đơn mới nhất của tôi hiện đang xử lý tới đâu
+    - đơn hàng đó đã shipping chưa
+    - đơn hàng đó đã completed chưa
+    - đơn hàng đó đã bị hủy chưa
+    - trạng thái hiện tại của đơn là gì
+    - đơn của tôi đã được xác nhận chưa
+    - đơn hàng đang ở bước nào rồi
+    - đơn của tôi đang pending hay processing
+    - đơn của tôi hiện đang shipping hay completed
+    - đơn hàng mới nhất của tôi hiện ở trạng thái gì
+    - đơn gần đây nhất của tôi hiện ra sao
+    - đơn hàng đó hiện đang xử lý như thế nào
+    - kiểm tra tiến độ đơn hàng giúp tôi
+    - đơn hàng của tôi hiện tại tới giai đoạn nào rồi
+
+- intent: out_of_scope
+  examples: |
+    - abcxyz
+    - trời hôm nay đẹp quá
+    - bạn ăn cơm chưa
+    - tôi không hiểu
+    - một cộng một bằng mấy
+    - bạn có biết thời tiết hôm nay không
+    - bạn có biết hôm nay là ngày gì không
+    - giải giúp tôi bài toán
+    - bạn có biết tôi đang nghĩ gì không
